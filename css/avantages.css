@@ -1,0 +1,68 @@
+/* --------------------------------- */
+/* Section Avantages KLIVIO */
+/* --------------------------------- */
+.klivio-advantages {
+    background-color: var(--color-white);
+    padding: 60px 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.advantage-content {
+    flex: 1;
+    max-width: 500px;
+    padding-right: 30px; /* Espace avant l'image */
+}
+
+.klivio-advantages h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: var(--color-dark-blue);
+}
+
+.advantages-list {
+    list-style: none;
+    padding: 0;
+}
+
+.advantages-list li {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #444;
+    display: flex;
+    align-items: center;
+}
+
+.advantages-list .icon {
+    font-size: 24px;
+    margin-right: 15px;
+    font-weight: 700;
+    line-height: 1;
+    /* La couleur verte des icônes sur la maquette */
+    color: var(--color-green); 
+    
+    /* Utilisation de symboles pour simuler les icônes */
+    font-family: Arial, sans-serif;
+}
+
+/* Partie droite : Illustration */
+.advantage-illustration {
+    flex: 1;
+    max-width: 600px;
+    min-height: 400px; /* Hauteur pour afficher l'image */
+    background-color: #f0f0f0; /* Couleur de fond pour le cadre */
+    
+    /* Configuration de l'image de la maquette */
+    background-image: url('Capture d’écran 2025-12-13 002212.jpg');
+    background-size: cover;
+    background-position: center 30%; /* Ajustement */
+    background-repeat: no-repeat;
+    
+    /* Pour simuler le cadre blanc autour de l'image si elle n'est pas déjà présente dans l'image */
+    border-radius: 4px;
+    overflow: hidden;
+}

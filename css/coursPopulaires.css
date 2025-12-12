@@ -1,0 +1,60 @@
+/* --------------------------------- */
+/* Section Formations Récentes (Style sombre) */
+/* --------------------------------- */
+.recent-courses {
+    background-color: var(--color-dark-blue); /* Fond sombre */
+    color: var(--color-white); /* Texte clair */
+    padding: 60px 80px;
+    text-align: center;
+}
+
+.recent-courses h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+/* Adaptation des cartes pour le fond sombre */
+.recent-courses .course-card {
+    /* Le .course-card prend par défaut le style de la section parente (.recent-courses) */
+    background-color: transparent; 
+}
+
+.recent-courses .course-info .instructor {
+    color: rgba(255, 255, 255, 0.7); /* Texte gris clair pour l'instructeur */
+}
+
+.recent-courses .course-info .description {
+    color: rgba(255, 255, 255, 0.5); /* Texte gris très clair pour la description */
+}
+
+/* Adaptation de l'étiquette de prix */
+.recent-courses .price-tag {
+    background-color: var(--color-white);
+    color: var(--color-dark-blue);
+}
+
+.recent-courses .price-tag .old-price {
+    color: #444; /* Gris plus foncé pour le texte barré */
+}
+
+
+/* Bouton "Voir plus de formations" (Style Clair) */
+.btn-view-all-light {
+    display: inline-block;
+    background-color: var(--color-white);
+    color: var(--color-dark-blue);
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+    border: 1px solid var(--color-white); /* Ajout d'une bordure */
+}
+
+.btn-view-all-light:hover {
+    background-color: transparent;
+    color: var(--color-white);
+}

@@ -1,0 +1,88 @@
+/* --------------------------------- */
+/* Section Créez vos formations (Fond Vert) */
+/* --------------------------------- */
+.create-courses {
+    /* Utilisation de la couleur verte vive comme fond de section */
+    background-color: var(--color-green); 
+    color: var(--color-dark-blue); /* Texte sombre sur fond clair */
+    padding: 60px 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Image à Gauche */
+.create-illustration {
+    flex: 1;
+    max-width: 50%;
+    min-height: 500px; /* Hauteur pour l'image */
+    
+    /* Configuration de l'image de la maquette */
+    background-image: url('Capture d’écran 2025-12-13 002229.jpg');
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Ombre pour donner de la profondeur */
+}
+
+/* Contenu à Droite */
+.create-content {
+    flex: 1;
+    max-width: 50%;
+    padding-left: 30px;
+}
+
+.create-courses h2 {
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    line-height: 1.1;
+    color: var(--color-dark-blue);
+}
+
+.create-list {
+    list-style: none;
+    padding: 0;
+}
+
+.create-list li {
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: 18px;
+    color: var(--color-dark-blue);
+    display: flex;
+    align-items: flex-start; /* Alignement en haut si le texte est long */
+}
+
+.create-list .icon {
+    font-size: 22px;
+    margin-right: 15px;
+    font-weight: 700;
+    line-height: 1;
+    /* La couleur des icônes est blanche (ou très claire) sur fond vert */
+    color: var(--color-white); 
+    
+    /* Pour simuler les icônes de la maquette */
+    font-family: Arial, sans-serif;
+    /* Petit cercle autour de l'icône, comme sur la maquette */
+    border: 2px solid var(--color-white); 
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0; /* Empêche l'icône d'être compressée */
+}
+
+/* Style de base pour un pied de page simple */
+.footer {
+    background-color: var(--color-dark-blue);
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}

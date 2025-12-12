@@ -1,0 +1,87 @@
+/* --------------------------------- */
+/* Section Avis Clients */
+/* --------------------------------- */
+.client-reviews {
+    background-color: var(--color-white);
+    color: var(--color-dark-blue);
+    padding: 60px 80px;
+    text-align: center;
+}
+
+.client-reviews h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+    color: var(--color-dark-blue);
+}
+
+.reviews-container {
+    display: flex;
+    justify-content: center;
+    gap: 100px; /* Grand écart entre les cartes comme sur la maquette */
+}
+
+.review-card {
+    max-width: 400px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Photo de Profil */
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    background-size: cover;
+    background-position: center;
+    border: 3px solid var(--color-white); /* Bordure pour l'effet de profondeur */
+    box-shadow: 0 0 0 10px rgba(0, 0, 0, 0.05); /* Ombre légère autour */
+}
+
+/* Note : Pour que ces photos apparaissent, vous devrez remplacer les chemins ci-dessous */
+/* J'utilise des couleurs de fond temporaires ici, car je ne peux pas intégrer les images directement */
+.photo-juliette {
+    /* Mettre le chemin vers l'image de Juliette ici */
+    background-image: url('url_vers_image_juliette.jpg');
+    background-color: #f7a233; /* Couleur de substitution */
+}
+
+.photo-camille {
+    /* Mettre le chemin vers l'image de Camille ici */
+    background-image: url('url_vers_image_camille.jpg');
+    background-color: #9c6c7d; /* Couleur de substitution */
+}
+
+.review-card h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+/* Notation (Étoiles) */
+.review-card .rating {
+    font-size: 28px;
+    margin-bottom: 15px;
+    letter-spacing: -2px;
+}
+
+/* Style spécifique aux étoiles des avis (couleur or/jaune foncée) */
+.review-card .rating.gold .star {
+    color: #f5b000;
+    opacity: 1; /* Toutes les étoiles remplies */
+}
+
+.review-card .rating.gold .star:last-child:not(.filled) {
+    opacity: 0.3; /* Si une étoile n'est pas remplie, elle est en opacité faible */
+}
+
+.review-card p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444;
+}
